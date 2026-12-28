@@ -5,6 +5,8 @@ description = "Agentic BI copilot: governed SQL + cited RAG over a sales warehou
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]
+# So that plain "pytest" finds the src package, as "python -m pytest" does.
+pythonpath = ["."]
 testpaths = ["tests"]
 filterwarnings = ["ignore::DeprecationWarning"]
 
